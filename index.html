@@ -1,1 +1,77 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>All Night - Coding Lyrics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="editor">
+
+        <div class="topbar">
+            <div class="dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>all_night_lyrics.js</p>
+        </div>
+
+        <div class="workspace">
+            <div class="sidebar">
+                <p>EXPLORER</p>
+                <p>📁 LYRICS</p>
+                <p>　📄 all_night.js</p>
+                <p>　🎵 audio.mp3</p>
+            </div>
+
+            <div class="code-area">
+                <div class="filename">
+                    all_night.js
+                </div>
+
+                <div class="code" id="code">
+                    <div class="line">
+                        <span class="number">1</span>
+                        <span class="keyword">const</span>
+                        <span class="variable">lyrics</span>
+                        =
+                        [
+                    </div>
+
+                    <div id="lyrics"></div>
+
+                    <div class="line">
+                        <span class="number">20</span>
+                        ];
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="statusbar">
+            <span>JavaScript</span>
+            <span>UTF-8</span>
+            <span>All Night - Beyoncé</span>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button id="playBtn">▶ PLAY</button>
+        <button id="pauseBtn">Ⅱ PAUSE</button>
+        <button id="restartBtn">↻ RESTART</button>
+    </div>
+
+    <audio id="music" src="All-Night.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
